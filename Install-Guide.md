@@ -33,4 +33,8 @@ pip install cymysql
 chmod +x *.sh
 ````
 
-7: ./stop.sh && ./run.sh && ./tail.sh
+7: Run the Server
+
+```
+./stop.sh && ./run.sh && ./tail.sh
+```
